@@ -4,8 +4,7 @@ V-Learn is a modern AI-powered MERN Stack E-Learning platform designed to provid
 
 The platform allows mentors to create and manage courses, upload multiple video lectures, track earnings, and interact with students through one-on-one doubt sessions. Students can learn through structured courses, virtual libraries, AI-powered chatbots, exams, and personalized course recommendations.
 
-## Deployed Link
-https://v-learn-beta.vercel.app/
+Deployed Link: https://v-learn-beta.vercel.app/
 ---
 
 # 🚀 Features
